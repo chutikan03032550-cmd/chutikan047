@@ -1,0 +1,257 @@
+/*ตั้งค่าพื้นฐาน*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}  
+    
+body{
+font-family: "Original Surfer", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background: #e9b8e9;
+}
+
+.browser{
+    max-width: 1200px;
+    margin:auto;
+    background:#76dfff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow:0 8px  30px rgba(0,0,0,10);
+}
+
+.navbar{
+    background-color: #a8e0f7;
+    padding: 25px 55px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+color: rgb(10, 66, 119);
+font-size: 45px;
+font-weight: 700;
+}
+
+.nav-links{
+    display: flex;
+    gap: 50px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    font-size: 23px;  
+    color: #79052c;   
+    transition: 0.7s;
+}
+
+.nav-links a:hover{
+    color: #01021d;
+}
+
+.hero{
+    background:#1797d3;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 60px;
+    display:flex ;
+    min-height: 240px;
+}
+
+.profile-icon{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #b3b8be;
+    border: 1px solid #a9abfa;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+.profile-icon  img{
+     width: 100%;
+    height: 100%;
+}
+
+.head{
+  width: 50px;
+  height: 50px;  
+  background: #6c6f70;
+  border-radius: 50%;
+  position: relative;
+  top: 30px;
+  left: 50px;
+}
+
+.body{
+    width: 100px;
+    height: 75px;
+    background-color: rgb(94, 96, 99);
+     border-radius: 60px 60px 0 0;
+     position: absolute;
+     bottom: 0;
+     left: 25px;
+}
+
+.hero-text h1{
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom:3px ;
+}
+.hero-text p{
+    font-size: 25px;
+    color: rgb(241, 242, 243);
+    line-height: 1.5;
+}
+
+/*project section*/
+.project {
+    padding: 15px 48px 55px;         /* ระยะห่างด้านใน */
+    background: #f7f4ef;        /* สีพื้นหลัง (สีขาวนวล) */
+}
+
+.projects h2{
+    font-size: 14px;            /* ขนาดตัวอักษรหัวข้อ */
+    margin-bottom: 24px;        /* ระยะห่างด้านล่าง */
+    color: #8da1b4;             /* สีตัวอักษร (สีเทาเข้มเกือบดำ) */
+}
+.project-container{
+    display: grid;              /* เรียงกล่องโปรเจกต์ต่อกันในแนวนอน */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;                  /* ระยะห่างระหว่างแต่ละกล่อง */
+}
+
+.project-card {
+    background: #e4c952;        /* สีพื้นหลังของกล่องโปรเจกต์ (สีเหลืองทอง) */
+    padding: 20px;              /* ระยะห่างด้านใน */
+    border-radius: 15px;         /* มุมโค้งมน */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* ใส่เงาให้กล่องดูมีมิติ */
+    transition: 0 3s;
+
+}
+
+.project-card:hover {
+    transform: translateY(7px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.2);
+}
+
+.project-image{
+    height: 100px;
+    border-radius:12px ;
+    display:  flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    font-weight: 500px;
+    margin-bottom: 24px;
+}
+
+.profile-one{
+    background: #88c3df;
+    color: #884778;
+}
+
+.profile-two{
+    background: #05131a;
+    color: #b3b4d6;
+}
+
+.profile-three{
+    background: #a2c7d8;
+    color: #884778;
+}
+
+/*project section*/
+.description{
+    display: flex;
+    flex-direction:  colum;
+    gap: 10px;
+}
+
+.line{
+    height: 15px;
+    background: #e7e4e7;
+    border-radius:10px;
+}
+.line-long{
+    width: 100%;
+}
+
+ .line-short{
+    width: 45%;
+ }
+
+
+
+
+
+
+
+ /*project section*/
+  .contact{
+    background: #89aee5;
+    padding: 40px 80px 30px;
+    display:  grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+  }
+
+  .contact-text{
+     font-size: 30px;
+     margin-bottom: 5px;
+  }
+
+   .contact-text{
+     font-size: 30px;
+   color: #b968a5;
+   }
+
+   .contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+   }
+
+   .contact-form  input
+   .contact-form textarea{
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid rgb(255, 0, 0);
+    border-radius: 10px;
+    font-family: 'prompt',sans-serif;
+    font-size: 20px;
+    outline: none;
+    background: rgb(106, 169, 194);
+   }
+
+  .contact-form  input{
+    height: 55px;
+  } 
+
+  .contact-form textarea{
+    height: 100px;
+    resize: vertical;
+  }
+
+  .contact-form input:focus
+  .contact-form textarea:focus{
+    border-color: #5ab4dd;
+  }
+
+  .contact-form{
+     width: 200px;
+     padding: 5px;
+     border: none;
+     border-radius: 30px;
+     color: #1887be;
+     font-family: 'prompt',sans-serif;
+      font-size: 20px;
+      cursor: pointer;
+      transition: .3s;
+   }
+
+   .contact-form button:hover{
+    background: #76dfff;
+   }
